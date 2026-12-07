@@ -1,0 +1,9 @@
+8
+713507;Laura Mendes Rocha;78.5
+712770;Diego Fonseca Lima;64.0
+756045;Clara Duarte Pinto;91.2
+761027;Marcos Vieira Castro;55.8
+731994;Sofia Araújo Gomes;82.0
+775290;André Teixeira Lopes;70.4
+739354;Bianca Freitas Campos;88.9
+768838;Rodrigo Santos Dias;47.3
